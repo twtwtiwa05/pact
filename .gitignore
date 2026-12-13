@@ -1,0 +1,37 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# local data (개발용 파일 저장소)
+.data/
+
+# env / secrets — 절대 커밋하지 않는다
+.env
+.env.*
+!.env.example
+
+# 저장소에 올리지 않는 작업 자료 (파일은 로컬에 그대로 둔다)
+interview/
+docs/report/
+docs/HANDOFF-소개PDF.md
+docs/시연영상-대본.md
+docs/SPEC.md
+docs/*.pdf
+
+# tooling
+.vercel/
+.omc/
+.claude/
+.ruff_cache/
+coverage/
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# 다른 작업 세션의 임시 폴더
+_workspace/
